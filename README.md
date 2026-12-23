@@ -21,7 +21,7 @@ Bengaluru, India · **9+ yrs** experience
 - 🚀 Senior Mobile Engineer with **9+ years** in React Native, iOS, and Android
 - 🏢 **Coram AI** (**1 YR**, *Jan 2026 - Present*) - Mobile Engineering (React Native), owning the iOS & Android app end-to-end and native iOS Guest Management revamp
 - 📱 **Ex-Quizizz** *(Now Wayground)* (**7 YRS 4 MOS**, *Sep 2018 - Dec 2025*) - led React Native app development (team of 5), scaling to **2M MAU**, **30M+ downloads**, and **4.1 → 4.9★**
-- 🤝 Built **Creso Partner and Investor apps** from scratch
+- 🤝 **Creso** *(Part-time project)* - built the **Creso Investor and Partner apps** from scratch
 - 🏍️ Built **Royal Brothers bike rental app** from scratch to **100K+ downloads** (**1 YR 4 MOS**, *Jun 2017 - Sep 2018*)
 - 💼 **Cognizant** (**6 MOS**, *Jan 2017 - Jun 2017*) - Java & SQL, Top 5 trainee · **Freelance Android Developer** (**9 MOS**, *May 2016 - Jan 2017*)
 - 📊 Creator of **RAM Meter** (**50K+** legacy downloads), plus **3 new Play Store / App Store apps shipped in Nov-Dec 2026** (**15.5K+** fresh Play downloads)
