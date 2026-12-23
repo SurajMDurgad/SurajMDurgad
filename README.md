@@ -10,38 +10,38 @@ Bengaluru, India · **9+ yrs** experience
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:surajmdurgad@gmail.com)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@surajmdurgad)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/surajmdurgad)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/surajmdurgad)
 
 </div>
 
 ---
 
-### Experience
+### About Me
 
-| Company | Role | Period | Impact |
-| :--- | :--- | :--- | :--- |
-| **Coram AI** | Mobile Engineer (RN) | **1 YR**<br/>*Jan 2026 - Present* | Owns RN app (iOS & Android) · native iOS revamp |
-| **Quizizz** *(Now Wayground)* | Mobile Lead (RN) | **7 YRS 4 MOS**<br/>*Sep 2018 - Dec 2025* | Led team of 5 · 2M MAU · 30M+ downloads · 4.1 → 4.9★ |
-| **Royal Brothers** | Software Engineer | **1 YR 4 MOS**<br/>*Jun 2017 - Sep 2018* | Built RN app from scratch · 100K+ downloads |
-| **Cognizant** | Programmer Analyst | **6 MOS**<br/>*Jan 2017 - Jun 2017* | Java & SQL · Top 5 trainee |
-| **Freelance** | Android Developer | **9 MOS**<br/>*May 2016 - Jan 2017* | Client Android & web apps |
-
-*Also built the **Creso** Partner & Investor mobile apps from scratch.*
+- 🚀 Senior Mobile Engineer with **9+ years** in React Native, iOS, and Android
+- 🏢 **Coram AI** (**1 YR**, *Jan 2026 - Present*) - Mobile Engineering (React Native), owning the iOS & Android app end-to-end and native iOS Guest Management revamp
+- 📱 **Ex-Quizizz** *(Now Wayground)* (**7 YRS 4 MOS**, *Sep 2018 - Dec 2025*) - led React Native app development (team of 5), scaling to **2M MAU**, **30M+ downloads**, and **4.1 → 4.9★**
+- 🤝 Built **Creso Partner and Investor apps** from scratch
+- 🏍️ Built **Royal Brothers bike rental app** from scratch to **100K+ downloads** (**1 YR 4 MOS**, *Jun 2017 - Sep 2018*)
+- 💼 **Cognizant** (**6 MOS**, *Jan 2017 - Jun 2017*) - Java & SQL, Top 5 trainee · **Freelance Android Developer** (**9 MOS**, *May 2016 - Jan 2017*)
+- 📊 Creator of **RAM Meter** (**50K+** legacy downloads), plus **3 new Play Store / App Store apps shipped in Nov-Dec 2026** (**15.5K+** fresh Play downloads)
+- ✨ Focused on UX, scalability, and high-impact mobile solutions
 
 ---
 
 ### Shipped Apps
 
-| App | Platform | Play Downloads | Links |
-| :--- | :--- | :--- | :--- |
-| **Wi-Fi Signal Strength Analyzer** | Android · iOS | **10K+** *(Nov 2026)* | [Play](https://play.google.com/store/apps/details?id=com.surajmdurgad.wifimeter) · [iOS](https://apps.apple.com/app/id6837664151) |
-| **RAM Meter: Status Bar & Widget** | Android | **5K+** *(Nov 2026 · **50K+** legacy)* | [Play](https://play.google.com/store/apps/details?id=com.surajmdurgad.rammetermonitor) |
-| **Failure of the Day** | Android · iOS | **500+** *(Dec 2026 · 16 langs)* | [Play](https://play.google.com/store/apps/details?id=com.surajmdurgad.failureoftheday) · [iOS](https://apps.apple.com/app/id6844816602) |
-| **RAM Meter Pro** *(Paid)* | Android | **500+** · **4.25★** *(44)* | [Play](https://play.google.com/store/apps/details?id=biz.coolpage.suraj.rammeterpro) |
+| App | Platform | Play Downloads | Highlights | Links |
+| :--- | :--- | :--- | :--- | :--- |
+| **Wi-Fi Signal Strength Analyzer** | Android `v0.5.7`<br/>iOS `v0.5.6` | **10K+**<br/>*Nov 2026* | Live dBm/latency meter, 2.4/5/6 GHz channels, "Wi-Fi or ISP?" check, speed test + bufferbloat grading, DNS benchmark, traceroute, LAN device discovery, 18 locales | [Play](https://play.google.com/store/apps/details?id=com.surajmdurgad.wifimeter) · [iOS](https://apps.apple.com/app/id6837664151) · [Site](https://surajmdurgad.com/wifi-signal-strength-analyzer.html) |
+| **RAM Meter: Status Bar & Widget** | Android `v6.96` | **5K+**<br/>*Nov 2026* · **50K+** *legacy* | 6 live status-bar & notification meters (RAM, storage, °C/°F, watts, ↓/↑ speed & data usage, dBm), resizable widgets, 24h history, Quick Settings tiles, 18 locales | [Play](https://play.google.com/store/apps/details?id=com.surajmdurgad.rammetermonitor) · [Site](https://surajmdurgad.com/rammeter.html) |
+| **Failure of the Day** | Android `v1.1.3`<br/>iOS `v1.1.3` | **500+**<br/>*Dec 2026* | Daily 2-min engineering & tech failure mysteries, 50-case catalog in **16 languages**, nightly GitHub Actions → Firebase Hosting feed, Firestore likes | [Play](https://play.google.com/store/apps/details?id=com.surajmdurgad.failureoftheday) · [iOS](https://apps.apple.com/app/id6844816602) · [Site](https://surajmdurgad.com/failure-of-the-day.html) |
+| **RAM Meter Pro** *(Paid)* | Android `v6.85` | **500+**<br/>**4.25★** *(44)* | Ad-free paid edition with all 6 live meters, screen-aware widgets, 24h history, Quick Settings tiles, Material You icon, 18 locales | [Play](https://play.google.com/store/apps/details?id=biz.coolpage.suraj.rammeterpro) |
 
-*Google Play tiers as of Dec 2026; iOS App Store downloads are in addition. Open source: [repo-work-timer](https://github.com/SurajMDurgad/repo-work-timer).*
+*Google Play tiers as of Dec 2026; iOS App Store downloads are in addition. Open source: [repo-work-timer](https://github.com/SurajMDurgad/repo-work-timer) (VS Code extension).*
 
 ---
 
-### Stack
+### Core Stack
 
-`React Native` · `TypeScript` · `Kotlin / Jetpack Compose` · `Swift / SwiftUI` · `Java` · `Firebase` · `StoreKit 2` · `Play Billing` · `GitHub Actions` · `Fastlane`
+`React Native` · `TypeScript` · `Kotlin / Jetpack Compose` · `Swift / SwiftUI` · `Java` · `Redux` · `React Query` · `Firebase` · `Firestore` · `StoreKit 2` · `Play Billing` · `AdMob UMP` · `GitHub Actions` · `Fastlane` · `Sentry`
