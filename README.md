@@ -20,7 +20,7 @@ Bengaluru, India · **9+ yrs** experience
 | Company | Role | Period | Impact |
 | :--- | :--- | :--- | :--- |
 | **Coram AI** | Mobile Engineer (RN) | **1 YR**<br/>*Jan 2026 - Present* | Owns RN app (iOS & Android) · native iOS revamp |
-| **Quizizz** *(Ex)* | Mobile Lead (RN) | **7 YRS 4 MOS**<br/>*Sep 2018 - Dec 2025* | Led team of 5 · 2M MAU · 30M+ downloads · 4.1 → 4.9★ |
+| **Quizizz** *(Now Wayground)* | Mobile Lead (RN) | **7 YRS 4 MOS**<br/>*Sep 2018 - Dec 2025* | Led team of 5 · 2M MAU · 30M+ downloads · 4.1 → 4.9★ |
 | **Royal Brothers** | Software Engineer | **1 YR 4 MOS**<br/>*Jun 2017 - Sep 2018* | Built RN app from scratch · 100K+ downloads |
 | **Cognizant** | Programmer Analyst | **6 MOS**<br/>*Jan 2017 - Jun 2017* | Java & SQL · Top 5 trainee |
 | **Freelance** | Android Developer | **9 MOS**<br/>*May 2016 - Jan 2017* | Client Android & web apps |
