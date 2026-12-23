@@ -38,7 +38,13 @@ Bengaluru, India · **9+ yrs** experience
 | **Failure of the Day** | Android `v1.1.3`<br/>iOS `v1.1.3` | **500+**<br/>*Dec 2026* | Daily 2-min engineering & tech failure mysteries, 50-case catalog in **16 languages**, nightly GitHub Actions → Firebase Hosting feed, Firestore likes | [Play](https://play.google.com/store/apps/details?id=com.surajmdurgad.failureoftheday) · [iOS](https://apps.apple.com/app/id6844816602) · [Site](https://surajmdurgad.com/failure-of-the-day.html) |
 | **RAM Meter Pro** *(Paid)* | Android `v6.85` | **500+**<br/>**4.25★** *(44)* | Ad-free paid edition with all 6 live meters, screen-aware widgets, 24h history, Quick Settings tiles, Material You icon, 18 locales | [Play](https://play.google.com/store/apps/details?id=biz.coolpage.suraj.rammeterpro) |
 
-*Google Play tiers as of Dec 2026; iOS App Store downloads are in addition. Open source: [repo-work-timer](https://github.com/SurajMDurgad/repo-work-timer) (VS Code extension).*
+*Google Play tiers as of Dec 2026; iOS App Store downloads are in addition.*
+
+---
+
+### Open Source & Developer Tooling
+
+- **[repo-work-timer](https://github.com/SurajMDurgad/repo-work-timer)** - A VS Code status-bar extension tracking monthly runtime across Antigravity, Claude Code, Codex, and terminal commands per Git repository, with local logs, history import, and CSV export.
 
 ---
 
